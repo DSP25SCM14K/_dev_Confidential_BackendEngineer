@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Dev Kumar backend engineering portfolio focused on Java, Spring Boot, Python, FastAPI, Kafka, Spark, Airflow, AWS, SQL, market data, CI/CD, testing, and observability."
+    />
+    <title>Dev Kumar | Backend Engineering Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="grid-backdrop" aria-hidden="true"></div>
+    <div class="signal-field" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <nav class="nav">
+        <a class="brand" href="#top" aria-label="Dev Kumar home">
+          <span class="brand-mark">DK</span>
+          <span>Dev Kumar</span>
+        </a>
+        <div class="nav-links" aria-label="Primary navigation">
+          <a href="#pipeline">Pipeline</a>
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#research">Research</a>
+        </div>
+        <a class="nav-action" href="https://github.com/devthedevil" target="_blank" rel="noreferrer">GitHub</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section">
+        <div class="section-inner hero-grid">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">Java / Spring Boot / Python / FastAPI / Kafka / Spark / AWS</p>
+            <h1>
+              I build backend systems that keep high-volume data
+              <span id="dynamicText" class="dynamic-text">trustworthy.</span>
+            </h1>
+            <p class="hero-lede">
+              Backend engineer with 8+ years building greenfield microservices, RESTful APIs, event-driven data
+              pipelines, SQL-backed services, and production AWS workloads. I like the craft behind dependable systems:
+              narrow contracts, clean stream semantics, lineage-aware data flows, testable release paths, and
+              operational signals that make the first failure explainable.
+            </p>
+            <div class="hero-actions">
+              <a class="button primary" href="#projects">View Projects</a>
+              <a class="button ghost" href="https://leetcode.com/u/dev_kumar_dklv/" target="_blank" rel="noreferrer">LeetCode</a>
+            </div>
+          </div>
+
+          <aside class="backend-console reveal" aria-label="Backend engineering console">
+            <div class="console-top">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <div class="console-body">
+              <div class="console-row active">
+                <span>apis</span>
+                <strong>Spring Boot, FastAPI, REST, GraphQL, gRPC</strong>
+              </div>
+              <div class="console-row">
+                <span>streams</span>
+                <strong>Kafka topics, partitions, schemas, ordering</strong>
+              </div>
+              <div class="console-row">
+                <span>data</span>
+                <strong>PostgreSQL, Snowflake, Hive, Hadoop, Redis</strong>
+              </div>
+              <div class="console-row">
+                <span>batch</span>
+                <strong>Spark, PySpark, Airflow, Databricks, lineage</strong>
+              </div>
+              <div class="console-row">
+                <span>cloud</span>
+                <strong>EC2, S3, Lambda, Step Functions, CloudWatch</strong>
+              </div>
+              <div class="console-row">
+                <span>verify</span>
+                <strong>Pytest, JUnit, Playwright, JMeter, CI/CD</strong>
+              </div>
+            </div>
+            <div class="quality-panel">
+              <span>release confidence</span>
+              <div class="meter"><i></i></div>
+              <strong>contract valid, event ordered, state explainable</strong>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="metric-band" aria-label="Impact highlights">
+        <div class="metric">
+          <strong>99.99%</strong>
+          <span>uptime across backend domains</span>
+        </div>
+        <div class="metric">
+          <strong>200K+</strong>
+          <span>daily requests supported</span>
+        </div>
+        <div class="metric">
+          <strong>500K+</strong>
+          <span>monthly events modeled</span>
+        </div>
+        <div class="metric">
+          <strong>60%</strong>
+          <span>deployment time cut</span>
+        </div>
+      </section>
+
+      <section id="pipeline" class="section systems-section">
+        <div class="section-inner">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Backend integrity loop</p>
+            <h2>From market or workflow events to audited data, APIs, and operations signals.</h2>
+            <p>
+              The work I keep choosing is the part of backend engineering where correctness and speed meet: validate the
+              contract, preserve event meaning, make SQL queries honest, run the release through tests, and leave enough
+              telemetry for the next engineer to understand what happened.
+            </p>
+          </div>
+
+          <div class="diagram-panel reveal">
+            <svg class="pipeline-diagram" viewBox="0 0 1200 640" role="img" aria-labelledby="diagramTitle diagramDesc">
+              <title id="diagramTitle">Backend market data and API integrity pipeline</title>
+              <desc id="diagramDesc">
+                Diagram showing market feeds and application events flowing into REST APIs, Kafka topics, Spark and
+                Airflow pipelines, SQL stores, analytics, observability, and CI/CD quality gates.
+              </desc>
+              <defs>
+                <linearGradient id="flowGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#30d8c4" />
+                  <stop offset="38%" stop-color="#f6c85f" />
+                  <stop offset="72%" stop-color="#83a8ff" />
+                  <stop offset="100%" stop-color="#ff7b92" />
+                </linearGradient>
+                <filter id="glow">
+                  <feGaussianBlur stdDeviation="3" result="blur" />
+                  <feMerge>
+                    <feMergeNode in="blur" />
+                    <feMergeNode in="SourceGraphic" />
+                  </feMerge>
+                </filter>
+              </defs>
+
+              <path class="flow-line main" d="M202 202 C300 92, 456 100, 536 194 S708 316, 818 206 S1010 112, 1100 218" />
+              <path class="flow-line alt" d="M1070 330 C958 462, 730 492, 578 430 S342 344, 204 424" />
+              <path class="connector teal" d="M452 270 C412 330, 356 362, 290 394" />
+              <path class="connector blue" d="M692 292 C674 354, 642 392, 596 424" />
+              <path class="connector pink" d="M918 330 C954 362, 992 396, 1030 440" />
+
+              <g class="node cyan" transform="translate(44 144)">
+                <rect width="190" height="132" rx="8" />
+                <text x="95" y="48" text-anchor="middle">Event intake</text>
+                <text x="95" y="82" text-anchor="middle">market | app</text>
+                <text x="95" y="110" text-anchor="middle">source systems</text>
+              </g>
+
+              <g class="node yellow" transform="translate(360 112)">
+                <rect width="218" height="152" rx="8" />
+                <text x="109" y="52" text-anchor="middle">API contracts</text>
+                <text x="109" y="86" text-anchor="middle">REST | GraphQL</text>
+                <text x="109" y="116" text-anchor="middle">schema | auth</text>
+              </g>
+
+              <g class="node green" transform="translate(650 158)">
+                <rect width="226" height="150" rx="8" />
+                <text x="113" y="50" text-anchor="middle">Stream core</text>
+                <text x="113" y="84" text-anchor="middle">Kafka | keys</text>
+                <text x="113" y="114" text-anchor="middle">ordering | lineage</text>
+              </g>
+
+              <g class="node pink" transform="translate(972 158)">
+                <rect width="184" height="150" rx="8" />
+                <text x="92" y="48" text-anchor="middle">Integrity view</text>
+                <text x="92" y="82" text-anchor="middle">alerts | SQL</text>
+                <text x="92" y="112" text-anchor="middle">dashboards</text>
+              </g>
+
+              <g class="node teal" transform="translate(142 390)">
+                <rect width="250" height="130" rx="8" />
+                <text x="125" y="46" text-anchor="middle">Compute plane</text>
+                <text x="125" y="80" text-anchor="middle">Spark | Airflow</text>
+                <text x="125" y="108" text-anchor="middle">Lambda | Step Fn</text>
+              </g>
+
+              <g class="node blue" transform="translate(492 420)">
+                <rect width="236" height="126" rx="8" />
+                <text x="118" y="46" text-anchor="middle">Data stores</text>
+                <text x="118" y="80" text-anchor="middle">Postgres | Snowflake</text>
+                <text x="118" y="106" text-anchor="middle">Hive | S3 | Redis</text>
+              </g>
+
+              <g class="node violet" transform="translate(828 408)">
+                <rect width="276" height="132" rx="8" />
+                <text x="138" y="48" text-anchor="middle">Operate release</text>
+                <text x="138" y="82" text-anchor="middle">CloudWatch | tests</text>
+                <text x="138" y="110" text-anchor="middle">Jenkins | Pipeline | IaC</text>
+              </g>
+
+              <g class="note" transform="translate(430 558)">
+                <rect width="520" height="66" rx="8" />
+                <text class="note-title" x="24" y="28">WORK I KEEP CHOOSING</text>
+                <text class="note-body" x="24" y="50">make fast data auditable, recoverable, and useful</text>
+              </g>
+            </svg>
+            <div class="mobile-flow" aria-label="Backend integrity pipeline">
+              <div class="mobile-node cyan">
+                <strong>Event intake</strong>
+                <span>market | app | source systems</span>
+              </div>
+              <div class="mobile-node yellow">
+                <strong>API contracts</strong>
+                <span>REST | GraphQL | schema | auth</span>
+              </div>
+              <div class="mobile-node green">
+                <strong>Stream core</strong>
+                <span>Kafka | keys | ordering | lineage</span>
+              </div>
+              <div class="mobile-node blue">
+                <strong>Compute and data</strong>
+                <span>Spark | Airflow | Postgres | Snowflake</span>
+              </div>
+              <div class="mobile-node pink">
+                <strong>Operate release</strong>
+                <span>CloudWatch | tests | Jenkins | IaC</span>
+              </div>
+              <div class="mobile-note">
+                <span>WORK I KEEP CHOOSING</span>
+                <strong>make fast data auditable, recoverable, and useful</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="principles-grid">
+            <article class="principle-card reveal">
+              <span>01</span>
+              <h3>Contracts before code paths</h3>
+              <p>REST and event schemas become easier to operate when validation, auth, and response shape are explicit.</p>
+            </article>
+            <article class="principle-card reveal">
+              <span>02</span>
+              <h3>Lineage over guesswork</h3>
+              <p>Kafka, Spark, Airflow, and SQL pipelines need enough metadata to explain where every derived value came from.</p>
+            </article>
+            <article class="principle-card reveal">
+              <span>03</span>
+              <h3>Release with evidence</h3>
+              <p>Pytest, JUnit, Playwright, JMeter, dashboards, and runbooks turn deployment into a measurable system change.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section skills-section">
+        <div class="section-inner split-layout">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Technical range</p>
+            <h2>Backend, streams, big data, cloud, and production quality.</h2>
+          </div>
+          <div class="skill-groups reveal">
+            <div>
+              <h3>Backend languages</h3>
+              <p>Java, Spring Boot, Python, FastAPI, Flask, Django, Scala, TypeScript, Node.js, C, C++, SQL, Bash</p>
+            </div>
+            <div>
+              <h3>Streaming and data</h3>
+              <p>Kafka, Spark, PySpark, Airflow, Databricks, Delta Lake, Snowflake, Hive, Hadoop, PostgreSQL, Redis</p>
+            </div>
+            <div>
+              <h3>AWS and architecture</h3>
+              <p>EC2, S3, Lambda, ECS, Step Functions, CloudWatch, CloudFormation, CodePipeline, IAM, VPC, RDS, SQS, SNS</p>
+            </div>
+            <div>
+              <h3>Quality and delivery</h3>
+              <p>Pytest, JUnit, Jest, Playwright, JMeter, TDD, Jenkins, GitHub Actions, GitLab CI, Docker, Kubernetes</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience" class="section experience-section">
+        <div class="section-inner">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Experience</p>
+            <h2>Backend systems, event streams, data pipelines, APIs, CI/CD, and AWS operations.</h2>
+          </div>
+
+          <div class="timeline">
+            <article class="experience-card reveal">
+              <div class="experience-meta">
+                <span>Mar 2025 - Present</span>
+                <h3>Sprouts AI | Senior Software Engineer (Backend / AWS) | Chicago, IL</h3>
+              </div>
+              <ul>
+                <li>Architected greenfield Python/FastAPI backend services on AWS (EC2, Lambda, Step Functions, S3) integrating OpenAI Responses API, Greenhouse ATS, and calendar APIs - taking the system from first commit to production at 99.95% uptime supporting 200K+ daily requests.</li>
+                <li>Built Kafka-driven event-streaming pipelines and Airflow-orchestrated ETL flows hydrating PostgreSQL and Snowflake at scale, with Spark (PySpark) batch jobs supporting analytics over millions of events/day with end-to-end data lineage.</li>
+                <li>Operated AWS via console, AWS CLI, and CloudFormation IaC, building Jenkins + CodePipeline CI/CD with Pytest and Playwright automated testing - cutting release lead time 50% and catching regressions before production.</li>
+                <li>Integrated ML models (embedding-based matching, prompt orchestration, RAG retrieval) into RESTful backend APIs that boosted recommendation accuracy 35%, leveraging Claude Code and Cursor for AI-assisted development across a six-engineer team.</li>
+              </ul>
+            </article>
+
+            <article class="experience-card reveal">
+              <div class="experience-meta">
+                <span>Aug 2023 - Mar 2025</span>
+                <h3>Resilience Inc | Software Engineer (Full-Stack / Data) | Chicago, IL</h3>
+              </div>
+              <ul>
+                <li>Designed and shipped Angular and React frontends backed by Java/Spring and Python services on AWS (EC2, S3, RDS) - supporting 5K+ daily users on the EdTech platform and exposing RESTful APIs queried over PostgreSQL and Snowflake big-data warehouses.</li>
+                <li>Built ETL/ELT data pipelines on Azure Databricks (PySpark, Delta Lake, Spark SQL) and Snowflake (Snowpipe, Streams, Tasks) plus Airflow DAGs - hydrating analytics with end-to-end data lineage on 500K+ monthly events from multiple source systems.</li>
+                <li>Drove peer code review and Jenkins-based CI/CD across full-stack PRs, with automated Pytest, JUnit, Jest, and Playwright coverage - raising sprint velocity 25% and standardizing build/deploy across 20+ microservices.</li>
+              </ul>
+            </article>
+
+            <article class="experience-card reveal">
+              <div class="experience-meta">
+                <span>Apr 2018 - Aug 2023</span>
+                <h3>Tata Steel | Software Engineer (Backend)</h3>
+              </div>
+              <ul>
+                <li>Architected greenfield Java/Spring Boot microservices and Kafka event streams integrating SAP MM, transportation, and dispatch systems - designing schemas, RESTful APIs, and SQL in big-data environments (Hive, Hadoop), serving 40K+ users at 99.99% uptime.</li>
+                <li>Operated AWS and Azure infrastructure via CLI and CloudFormation/Terraform IaC, with JMeter load testing, Jenkins CI/CD, and JUnit/TDD test suites - cutting deployment time 60% and stabilizing production through structured incident response.</li>
+                <li>Led Agile SDLC across frontend (Angular) and backend teams, mentored junior engineers on application architecture and scalability patterns, and partnered with business stakeholders on requirements refinement.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section projects-section">
+        <div class="section-inner">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Project proof</p>
+            <h2>Market data, streaming analytics, backend systems, AI assistants, and research.</h2>
+            <p>Demo and source-code links are separated wherever a live demo exists.</p>
+          </div>
+
+          <div class="project-grid">
+            <article class="project-card featured reveal">
+              <h3>CME MDP 3.0 Multicast Feed Handler</h3>
+              <p>Production-style C++ market data feed handler for multicast UDP parsing, SBE decoding, order-book reconstruction, gap recovery, and low-level reliability.</p>
+              <div class="tags">C++ | Market Data | UDP | SBE</div>
+              <div class="project-links">
+                <a class="project-link source" href="https://github.com/devthedevil/CME-Multicast-Market-Data-Feed-Handler-C-" target="_blank" rel="noreferrer">Source Code</a>
+              </div>
+            </article>
+
+            <article class="project-card featured reveal">
+              <h3>Real-time Stock Market Analysis Pipeline</h3>
+              <p>End-to-end Kafka and Spark streaming pipeline on AWS for ingest, transform, load, analytics, and observable equity tick data flow.</p>
+              <div class="tags">Python | Kafka | Spark | AWS</div>
+              <div class="project-links">
+                <a class="project-link source" href="https://github.com/devthedevil/Realtime-Stock-Market-Analysis" target="_blank" rel="noreferrer">Source Code</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <h3>TradeSentinel</h3>
+              <p>AI-powered trading insights platform combining market data, agentic analysis, TypeScript services, and dashboard workflows.</p>
+              <div class="tags">TypeScript | Trading | Node.js</div>
+              <div class="project-links">
+                <a class="project-link demo" href="https://tradesentinel.vercel.app/" target="_blank" rel="noreferrer">Demo</a>
+                <a class="project-link source" href="https://github.com/devthedevil/tradesentinel" target="_blank" rel="noreferrer">Source Code</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <h3>AskMyStore</h3>
+              <p>Agentic AI retail assistant with retrieval-augmented generation, product catalog workflows, and backend orchestration.</p>
+              <div class="tags">AI | RAG | Backend</div>
+              <div class="project-links">
+                <a class="project-link demo" href="https://askmystore.vercel.app/" target="_blank" rel="noreferrer">Demo</a>
+                <a class="project-link source" href="https://github.com/devthedevil/AskMyStore" target="_blank" rel="noreferrer">Source Code</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <h3>LangChain Chat with Search</h3>
+              <p>Conversational search assistant combining tool use, retrieval, and response synthesis for practical information workflows.</p>
+              <div class="tags">LangChain | Search | Agents</div>
+              <div class="project-links">
+                <a class="project-link source" href="https://github.com/devthedevil/LangChain-Chat-with-Search" target="_blank" rel="noreferrer">Source Code</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <h3>STRANGERS</h3>
+              <p>Full social platform with authentication, posts, likes, comments, anonymous chat, and follow graph.</p>
+              <div class="tags">MERN | Social | Auth</div>
+              <div class="project-links">
+                <a class="project-link source" href="https://github.com/devthedevil/Strangers" target="_blank" rel="noreferrer">Source Code</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <h3>EXPERIMENTAL OPERATING SYSTEM</h3>
+              <p>Operating-system learning project covering process, memory, and systems-level fundamentals.</p>
+              <div class="tags">OS | Systems | C</div>
+              <div class="project-links">
+                <a class="project-link source" href="https://github.com/devthedevil/EXPOS" target="_blank" rel="noreferrer">Source Code</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <h3>Character Device Driver</h3>
+              <p>Linux driver project focused on kernel interfaces, device files, and careful low-level programming practice.</p>
+              <div class="tags">Linux | Kernel | C</div>
+              <div class="project-links">
+                <a class="project-link source" href="https://github.com/devthedevil/Character-Device-Driver" target="_blank" rel="noreferrer">Source Code</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <h3>16-Bit RISC Processor</h3>
+              <p>Hardware lab project implementing a compact RISC processor design and validating architecture fundamentals.</p>
+              <div class="tags">Architecture | Hardware | RISC</div>
+              <div class="project-links">
+                <a class="project-link source" href="https://github.com/devthedevil/Hardware-lab" target="_blank" rel="noreferrer">Source Code</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <h3>Pitch Perfect</h3>
+              <p>iOS audio-recording app in Swift using modern UI patterns and device-first interaction design.</p>
+              <div class="tags">Swift | iOS | Audio</div>
+              <div class="project-links">
+                <a class="project-link source" href="https://github.com/devthedevil/Pitch_Perfect" target="_blank" rel="noreferrer">Source Code</a>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <h3>IEEE Movie Recommendation Study</h3>
+              <p>Published comparative study of recommendation approaches, with notebook source and certificate available.</p>
+              <div class="tags">Recommendation | Research | ML</div>
+              <div class="project-links">
+                <a class="project-link paper" href="https://ieeexplore.ieee.org/document/10094480" target="_blank" rel="noreferrer">Paper</a>
+                <a class="project-link source" href="https://github.com/devthedevil/Comparative-Study-of-Movie-Recommendation-System/blob/main/Netflix_Movie.ipynb" target="_blank" rel="noreferrer">Source Code</a>
+                <a class="project-link certificate" href="https://drive.google.com/file/d/1rayr6Cht6quyLUJOXWOAcBi_rxQp2Ol0/view" target="_blank" rel="noreferrer">Certificate</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="research" class="section research-section">
+        <div class="section-inner research-card reveal">
+          <div>
+            <p class="eyebrow">Publication</p>
+            <h2>A Comparative Study of Movie Recommendation Systems</h2>
+            <p>
+              IEEE-published research with implementation source available. The same engineering instinct carries into
+              backend systems: compare approaches, explain trade-offs, and make behavior reproducible.
+            </p>
+          </div>
+          <div class="project-links">
+            <a class="project-link paper" href="https://ieeexplore.ieee.org/document/10094480" target="_blank" rel="noreferrer">Paper</a>
+            <a class="project-link source" href="https://github.com/devthedevil/Comparative-Study-of-Movie-Recommendation-System/blob/main/Netflix_Movie.ipynb" target="_blank" rel="noreferrer">Source Code</a>
+            <a class="project-link certificate" href="https://drive.google.com/file/d/1rayr6Cht6quyLUJOXWOAcBi_rxQp2Ol0/view" target="_blank" rel="noreferrer">Certificate</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="section-inner footer-inner">
+        <span>Dev Kumar</span>
+        <div>
+          <a href="https://github.com/devthedevil" target="_blank" rel="noreferrer">GitHub</a>
+          <a href="https://leetcode.com/u/dev_kumar_dklv/" target="_blank" rel="noreferrer">LeetCode</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
